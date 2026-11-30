@@ -443,7 +443,7 @@
           <h1 class="text-white text-2xl md:text-3xl font-extrabold text-center">Dashboard Consolidado</h1>
           <p class="text-cyan-100 text-sm mt-1 text-center">Índice de Oportunidad + Empleabilidad por facultad</p>
         </div>
-        <div class="text-xs text-cyan-50 bg-white/10 rounded-full px-4 py-2 border border-white/20">Actualizado: octubre 2026</div>
+        <div class="text-xs text-cyan-50 bg-white/10 rounded-full px-4 py-2 border border-white/20">Actualizado: noviembre 2026</div>
       </div>
     </div>
   </header>
@@ -484,7 +484,8 @@
       { id: "educacion", name: "Facultad de Ciencias de la Educación" },
       { id: "agro", name: "Facultad de Ciencias Agropecuarias" },
       { id: "ingenieria", name: "Facultad de Ingeniería" },
-      { id: "negocios", name: "Escuela de Negocios" },
+      { id: "feeds", name: "Facultad de Economía, Empresa y Desarrollo Sostenible" },
+      { id: "negocios", name: "Posgrados" },
       { id: "bases_extraidas", name: "Bases Extraidas" }
     ];
 
@@ -498,7 +499,8 @@
       educacion: { primary: "#166534", secondary: "#2f7d32", soft: "#f0fdf4", rgb: "22, 101, 52" },
       agro: { primary: "#3f6212", secondary: "#4d7c0f", soft: "#f7fee7", rgb: "63, 98, 18" },
       ingenieria: { primary: "#0f4c81", secondary: "#1178b5", soft: "#eff6ff", rgb: "15, 76, 129" },
-      negocios: { primary: "#7f1d1d", secondary: "#b91c1c", soft: "#fef2f2", rgb: "127, 29, 29" },
+      feeds: { primary: "#7f1d1d", secondary: "#b91c1c", soft: "#fef2f2", rgb: "127, 29, 29" },
+      negocios: { primary: "#312e81", secondary: "#4f46e5", soft: "#eef2ff", rgb: "49, 46, 129" },
       bases_extraidas: { primary: "#4b5563", secondary: "#6b7280", soft: "#f9fafb", rgb: "75, 85, 99" }
     };
 
@@ -2248,7 +2250,7 @@
       },
       "insights": {
         "vacantes": [
-          "Ingeniería Industrial e Ingeniería de Software suman el 59% de las vacantes analizadas (2.431 y 1.962 de 7.430).",
+          "Ingeniería Industrial y Ingeniería de Software suman el 59% de las vacantes analizadas (2.431 y 1.962 de 7.430).",
           "Ingeniería Química registra 93 vacantes, el 1% del total de la facultad.",
           "El 57% de las vacantes publica salario (4.251 de 7.430); el resto lo declara confidencial o a convenir."
         ],
@@ -3349,6 +3351,2567 @@
       ]
     };
 
+    const feedsEmpleabilidadData = {
+      "kpis": {
+        "totalVacantes": 5065,
+        "programasCubiertos": 5,
+        "ciudadesConPresencia": 144
+      },
+      "vacantesPorPrograma": [
+        {
+          "programa": "Finanzas y Comercio Internacional",
+          "vacantes": 1226,
+          "color": "#7f1d1d"
+        },
+        {
+          "programa": "Administración de Empresas",
+          "vacantes": 1469,
+          "color": "#0ea5a5"
+        },
+        {
+          "programa": "Negocios y Relaciones Internacionales",
+          "vacantes": 587,
+          "color": "#f59e0b"
+        },
+        {
+          "programa": "Contaduría Pública",
+          "vacantes": 1566,
+          "color": "#1178b5"
+        },
+        {
+          "programa": "Economía",
+          "vacantes": 217,
+          "color": "#6d28d9"
+        }
+      ],
+      "salarios": {
+        "coberturaTexto": "3.040/5.065 = 60%",
+        "programas": [
+          {
+            "programa": "Finanzas y Comercio Internacional",
+            "conSalario": 714,
+            "mediana": 3500000,
+            "promedio": 4181523,
+            "min": 1000000,
+            "max": 19500000,
+            "p25": 2750000,
+            "p75": 5000000
+          },
+          {
+            "programa": "Administración de Empresas",
+            "conSalario": 874,
+            "mediana": 3800000,
+            "promedio": 4643298,
+            "min": 1111111,
+            "max": 19500000,
+            "p25": 2750000,
+            "p75": 5300000
+          },
+          {
+            "programa": "Negocios y Relaciones Internacionales",
+            "conSalario": 334,
+            "mediana": 3750000,
+            "promedio": 4472980,
+            "min": 1750000,
+            "max": 16500000,
+            "p25": 2750000,
+            "p75": 5450000
+          },
+          {
+            "programa": "Contaduría Pública",
+            "conSalario": 993,
+            "mediana": 3250000,
+            "promedio": 3799550,
+            "min": 1000000,
+            "max": 20000000,
+            "p25": 2700000,
+            "p75": 4300000
+          },
+          {
+            "programa": "Economía",
+            "conSalario": 125,
+            "mediana": 3750000,
+            "promedio": 4345205,
+            "min": 1422000,
+            "max": 11250000,
+            "p25": 2750000,
+            "p75": 5000000
+          }
+        ]
+      },
+      "rangosSalariales": {
+        "programas": [
+          "Finanzas y Comercio Internacional",
+          "Administración de Empresas",
+          "Negocios y Relaciones Internacionales",
+          "Contaduría Pública",
+          "Economía"
+        ],
+        "filas": [
+          {
+            "rango": "< 1.5M",
+            "valores": [
+              3,
+              5,
+              0,
+              4,
+              1
+            ]
+          },
+          {
+            "rango": "1.5M - 2M",
+            "valores": [
+              43,
+              35,
+              13,
+              39,
+              4
+            ]
+          },
+          {
+            "rango": "2M - 2.5M",
+            "valores": [
+              68,
+              92,
+              20,
+              123,
+              9
+            ]
+          },
+          {
+            "rango": "2.5M - 3M",
+            "valores": [
+              105,
+              108,
+              73,
+              183,
+              26
+            ]
+          },
+          {
+            "rango": "3M - 4M",
+            "valores": [
+              205,
+              211,
+              77,
+              315,
+              23
+            ]
+          },
+          {
+            "rango": "4M - 6M",
+            "valores": [
+              189,
+              249,
+              76,
+              231,
+              40
+            ]
+          },
+          {
+            "rango": "> 6M",
+            "valores": [
+              101,
+              174,
+              75,
+              98,
+              22
+            ]
+          },
+          {
+            "rango": "Total",
+            "valores": [
+              714,
+              874,
+              334,
+              993,
+              125
+            ],
+            "total": true
+          }
+        ]
+      },
+      "topCiudades": [
+        {
+          "ciudad": "Bogotá",
+          "vacantes": 2909
+        },
+        {
+          "ciudad": "Medellín",
+          "vacantes": 528
+        },
+        {
+          "ciudad": "Cali",
+          "vacantes": 317
+        },
+        {
+          "ciudad": "Barranquilla",
+          "vacantes": 216
+        },
+        {
+          "ciudad": "Bucaramanga",
+          "vacantes": 85
+        },
+        {
+          "ciudad": "Pereira",
+          "vacantes": 58
+        },
+        {
+          "ciudad": "Cartagena",
+          "vacantes": 55
+        },
+        {
+          "ciudad": "Villavicencio",
+          "vacantes": 41
+        },
+        {
+          "ciudad": "Cota",
+          "vacantes": 40
+        },
+        {
+          "ciudad": "Funza",
+          "vacantes": 36
+        },
+        {
+          "ciudad": "Itagüí",
+          "vacantes": 30
+        }
+      ],
+      "ciudadesPorPrograma": {
+        "Finanzas y Comercio Internacional": [
+          "Bogotá (721)",
+          "Medellín (121)",
+          "Cali (80)"
+        ],
+        "Administración de Empresas": [
+          "Bogotá (750)",
+          "Medellín (163)",
+          "Cali (96)"
+        ],
+        "Negocios y Relaciones Internacionales": [
+          "Bogotá (351)",
+          "Medellín (77)",
+          "Barranquilla (39)"
+        ],
+        "Contaduría Pública": [
+          "Bogotá (925)",
+          "Medellín (152)",
+          "Cali (114)"
+        ],
+        "Economía": [
+          "Bogotá (162)",
+          "Medellín (15)",
+          "Barranquilla (7)"
+        ]
+      },
+      "empleadoresPorPrograma": {
+        "Finanzas y Comercio Internacional": [
+          "Sin dato (45)",
+          "NEXA BPO (32)",
+          "BANCO MUNDO MUJER (25)",
+          "Manpower Group Colombia (17)",
+          "ADECCO COLOMBIA S A (16)"
+        ],
+        "Administración de Empresas": [
+          "Sin dato (106)",
+          "Adecco Colombia S.A. (18)",
+          "AGENCIA DE EMPLEO COMFAMA (17)",
+          "ADECCO COLOMBIA S A (13)",
+          "AGENCIA DE EMPLEO Y FOMENTO EMPRESARIAL COMPENSAR (13)"
+        ],
+        "Negocios y Relaciones Internacionales": [
+          "Sin dato (26)",
+          "EDITORA TKE LEARNING COLOMBIA  SAS (16)",
+          "MANPOWER (9)",
+          "AGENCIA DE EMPLEO CAFAM (8)",
+          "Adecco Colombia S.A. (7)"
+        ],
+        "Contaduría Pública": [
+          "Sin dato (46)",
+          "SERDAN - MISION TEMPORAL (25)",
+          "Adecco Colombia S.A. (25)",
+          "AGENCIA DE EMPLEO COMFAMA (24)",
+          "Manpower Group Colombia (20)"
+        ],
+        "Economía": [
+          "ADECCO COLOMBIA S A (9)",
+          "Sin dato (8)",
+          "MANPOWER (5)",
+          "Adecco Colombia S.A. (4)",
+          "BBVA (3)"
+        ]
+      },
+      "empresasConfidenciales": {
+        "Finanzas y Comercio Internacional": 262,
+        "Administración de Empresas": 335,
+        "Negocios y Relaciones Internacionales": 147,
+        "Contaduría Pública": 282,
+        "Economía": 52
+      },
+      "topCargos": {
+        "Finanzas y Comercio Internacional": [
+          "Analista de tesorería (43)",
+          "Analista financiero (39)",
+          "Analista de comercio exterior (31)",
+          "Analista de crédito (29)",
+          "Analista de cartera (22)",
+          "Coordinador de comercio exterior (18)",
+          "Coordinador financiero (12)",
+          "Gerente financiero (8)",
+          "Director financiero (8)",
+          "Financial analyst (8)"
+        ],
+        "Administración de Empresas": [
+          "Analista de compras (57)",
+          "Coordinador de compras (28)",
+          "Ejecutivo comercial (28)",
+          "Director comercial (18)",
+          "Coordinador de mercadeo (17)",
+          "Coordinador administrativo (15)",
+          "Analista de talento humano (13)",
+          "Jefe de compras (13)",
+          "Líder comercial (12)",
+          "Gerente comercial (12)"
+        ],
+        "Negocios y Relaciones Internacionales": [
+          "Key account manager (23)",
+          "Business junior (12)",
+          "Analista de compras internacionales (11)",
+          "Kam (8)",
+          "Business development manager (8)",
+          "Business development executive (7)",
+          "Gestor de negocios (6)",
+          "Ejecutivo comercial bilingüe (5)",
+          "Ejecutivo comercial (5)",
+          "Hr business partner (4)"
+        ],
+        "Contaduría Pública": [
+          "Analista contable (152)",
+          "Contador (128)",
+          "Contador público (82)",
+          "Analista de impuestos (47)",
+          "Coordinador contable (46)",
+          "Analista de contabilidad (24)",
+          "Analista de costos (22)",
+          "Jefe de contabilidad (20)",
+          "Auditor (13)",
+          "Auditor interno (13)"
+        ],
+        "Economía": [
+          "Analista de datos (22)",
+          "Analista de inteligencia de negocios (4)",
+          "Jefe comercial (3)",
+          "Analista bi (3)",
+          "Cientifico de datos (3)",
+          "Practicante de economia (2)",
+          "Analista de inteligencia comercial (2)",
+          "Analista de programación y estadistica (2)",
+          "Gerente comercial de investigación de mercados (2)",
+          "Analista de sostenibilidad y ambiente (2)"
+        ]
+      },
+      "topCompetencias": {
+        "Finanzas y Comercio Internacional": [
+          "Organización y planificación (54)",
+          "Excel (52)",
+          "Crédito y cartera (48)",
+          "Inversiones y banca (44)",
+          "Liderazgo (39)",
+          "Tesorería (38)",
+          "Pensamiento analítico (35)",
+          "Análisis financiero (31)",
+          "Trabajo en equipo (26)",
+          "Orientación al servicio (26)"
+        ],
+        "Administración de Empresas": [
+          "Gestión comercial y de clientes (118)",
+          "Planeación estratégica (86)",
+          "Logística y operaciones (86)",
+          "Liderazgo (85)",
+          "Organización y planificación (61)",
+          "Excel (55)",
+          "Indicadores / KPI (54)",
+          "Mercadeo (49)",
+          "Compras y abastecimiento (48)",
+          "Gestión de proyectos (43)"
+        ],
+        "Negocios y Relaciones Internacionales": [
+          "Gestión comercial y ventas B2B (89)",
+          "Excel (46)",
+          "Negociación (46)",
+          "Desarrollo de negocios (43)",
+          "Negociación internacional (39)",
+          "Liderazgo (34)",
+          "Organización y planificación (32)",
+          "Orientación a resultados (27)",
+          "Proactividad (26)",
+          "Trabajo en equipo (25)"
+        ],
+        "Contaduría Pública": [
+          "Impuestos y tributaria (137)",
+          "Excel (90)",
+          "Auditoría (78)",
+          "Estados financieros (76)",
+          "Conciliaciones (76)",
+          "Organización y planificación (68)",
+          "NIIF (61)",
+          "Liderazgo (47)",
+          "Pensamiento analítico (45)",
+          "Nómina (41)"
+        ],
+        "Economía": [
+          "Análisis de datos y estadística (23)",
+          "Organización y planificación (21)",
+          "Inteligencia de negocios / mercados (17)",
+          "Excel (17)",
+          "Pensamiento analítico (15)",
+          "Modelos y proyecciones (10)",
+          "Investigación económica (10)",
+          "Liderazgo (9)",
+          "R / Stata / SAS (7)",
+          "Power BI (7)"
+        ]
+      },
+      "mapaHabilidades": [
+        {
+          "programa": "FINANZAS Y COMERCIO INTERNACIONAL",
+          "vacantes": 1226,
+          "color": "#7f1d1d",
+          "bloques": [
+            "Técnicas: crédito y cartera (48), inversiones y banca (44), tesorería (38), análisis financiero (31), presupuesto (24)",
+            "Herramientas: excel (52), office (16), power bi (13), erp (7), sap (4)",
+            "Blandas: organización y planificación (54), liderazgo (39), pensamiento analítico (35), trabajo en equipo (26), orientación al servicio (26)"
+          ]
+        },
+        {
+          "programa": "ADMINISTRACIÓN DE EMPRESAS",
+          "vacantes": 1469,
+          "color": "#0ea5a5",
+          "bloques": [
+            "Técnicas: gestión comercial y de clientes (118), planeación estratégica (86), logística y operaciones (86), indicadores / kpi (54), mercadeo (49)",
+            "Herramientas: excel (55), office (24), power bi (11), sap / erp (10), crm / salesforce (7)",
+            "Blandas: liderazgo (85), organización y planificación (61), negociación (39), orientación al servicio (26), pensamiento analítico (22)"
+          ]
+        },
+        {
+          "programa": "NEGOCIOS Y RELACIONES INTERNACIONALES",
+          "vacantes": 587,
+          "color": "#f59e0b",
+          "bloques": [
+            "Técnicas: gestión comercial y ventas b2b (89), desarrollo de negocios (43), negociación internacional (39), comercio exterior (15), gestión de cuentas clave (kam) (11)",
+            "Herramientas: excel (46), crm / salesforce (12), office (6), power bi (5), sap (2)",
+            "Blandas: negociación (46), liderazgo (34), organización y planificación (32), orientación a resultados (27), proactividad (26)"
+          ]
+        },
+        {
+          "programa": "CONTADURÍA PÚBLICA",
+          "vacantes": 1566,
+          "color": "#1178b5",
+          "bloques": [
+            "Técnicas: impuestos y tributaria (137), auditoría (78), estados financieros (76), conciliaciones (76), niif (61)",
+            "Herramientas: excel (90), office (29), sap (27), siigo (9), power bi (9)",
+            "Blandas: organización y planificación (68), liderazgo (47), pensamiento analítico (45), trabajo en equipo (30), inglés (25)"
+          ]
+        },
+        {
+          "programa": "ECONOMÍA",
+          "vacantes": 217,
+          "color": "#6d28d9",
+          "bloques": [
+            "Técnicas: análisis de datos y estadística (23), inteligencia de negocios / mercados (17), modelos y proyecciones (10), investigación económica (10), riesgo (4)",
+            "Herramientas: excel (17), r / stata / sas (7), power bi (7), python (4), sql (3)",
+            "Blandas: organización y planificación (21), pensamiento analítico (15), liderazgo (9), inglés (6), trabajo en equipo (4)"
+          ]
+        }
+      ],
+      "modalidad": {
+        "cobertura": "Modalidad identificada por mención en el título o la descripción (247 de 5065 vacantes).",
+        "items": [
+          {
+            "tipo": "Presencial",
+            "valor": 118
+          },
+          {
+            "tipo": "Híbrido",
+            "valor": 85
+          },
+          {
+            "tipo": "Remoto",
+            "valor": 44
+          }
+        ]
+      },
+      "mapa": {
+        "ciudades": [
+          {
+            "ciudad": "Bogotá",
+            "lat": 4.711,
+            "lng": -74.072,
+            "vacantes": 2909,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 721,
+              "Administración de Empresas": 750,
+              "Negocios y Relaciones Internacionales": 351,
+              "Contaduría Pública": 925,
+              "Economía": 162
+            }
+          },
+          {
+            "ciudad": "Medellín",
+            "lat": 6.244,
+            "lng": -75.581,
+            "vacantes": 528,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 121,
+              "Administración de Empresas": 163,
+              "Negocios y Relaciones Internacionales": 77,
+              "Contaduría Pública": 152,
+              "Economía": 15
+            }
+          },
+          {
+            "ciudad": "Cali",
+            "lat": 3.452,
+            "lng": -76.532,
+            "vacantes": 317,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 80,
+              "Administración de Empresas": 96,
+              "Negocios y Relaciones Internacionales": 23,
+              "Contaduría Pública": 114,
+              "Economía": 4
+            }
+          },
+          {
+            "ciudad": "Barranquilla",
+            "lat": 10.964,
+            "lng": -74.796,
+            "vacantes": 216,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 55,
+              "Administración de Empresas": 63,
+              "Negocios y Relaciones Internacionales": 39,
+              "Contaduría Pública": 52,
+              "Economía": 7
+            }
+          },
+          {
+            "ciudad": "Bucaramanga",
+            "lat": 7.119,
+            "lng": -73.122,
+            "vacantes": 85,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 18,
+              "Administración de Empresas": 35,
+              "Negocios y Relaciones Internacionales": 6,
+              "Contaduría Pública": 26
+            }
+          },
+          {
+            "ciudad": "Pereira",
+            "lat": 4.813,
+            "lng": -75.696,
+            "vacantes": 58,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 13,
+              "Administración de Empresas": 24,
+              "Negocios y Relaciones Internacionales": 2,
+              "Contaduría Pública": 15,
+              "Economía": 4
+            }
+          },
+          {
+            "ciudad": "Cartagena",
+            "lat": 10.391,
+            "lng": -75.479,
+            "vacantes": 55,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 8,
+              "Administración de Empresas": 26,
+              "Negocios y Relaciones Internacionales": 6,
+              "Contaduría Pública": 13,
+              "Economía": 2
+            }
+          },
+          {
+            "ciudad": "Villavicencio",
+            "lat": 4.142,
+            "lng": -73.627,
+            "vacantes": 41,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 8,
+              "Administración de Empresas": 18,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 14
+            }
+          },
+          {
+            "ciudad": "Cota",
+            "lat": 4.809,
+            "lng": -74.103,
+            "vacantes": 40,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 13,
+              "Administración de Empresas": 11,
+              "Negocios y Relaciones Internacionales": 3,
+              "Contaduría Pública": 12,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Funza",
+            "lat": 4.716,
+            "lng": -74.211,
+            "vacantes": 36,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 8,
+              "Administración de Empresas": 10,
+              "Negocios y Relaciones Internacionales": 4,
+              "Contaduría Pública": 14
+            }
+          },
+          {
+            "ciudad": "Itagüí",
+            "lat": 6.184,
+            "lng": -75.599,
+            "vacantes": 30,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 7,
+              "Administración de Empresas": 14,
+              "Negocios y Relaciones Internacionales": 3,
+              "Contaduría Pública": 6
+            }
+          },
+          {
+            "ciudad": "Chía",
+            "lat": 4.861,
+            "lng": -74.058,
+            "vacantes": 26,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 8,
+              "Administración de Empresas": 6,
+              "Contaduría Pública": 11,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Ibagué",
+            "lat": 4.438,
+            "lng": -75.232,
+            "vacantes": 26,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 5,
+              "Administración de Empresas": 16,
+              "Contaduría Pública": 5
+            }
+          },
+          {
+            "ciudad": "Cúcuta",
+            "lat": 7.894,
+            "lng": -72.508,
+            "vacantes": 25,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 8,
+              "Administración de Empresas": 7,
+              "Negocios y Relaciones Internacionales": 4,
+              "Contaduría Pública": 5,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Yumbo",
+            "lat": 3.585,
+            "lng": -76.495,
+            "vacantes": 25,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 7,
+              "Administración de Empresas": 6,
+              "Negocios y Relaciones Internacionales": 3,
+              "Contaduría Pública": 8,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Mosquera",
+            "lat": 4.706,
+            "lng": -74.23,
+            "vacantes": 24,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 4,
+              "Administración de Empresas": 8,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 11
+            }
+          },
+          {
+            "ciudad": "Montería",
+            "lat": 8.748,
+            "lng": -75.881,
+            "vacantes": 20,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 4,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 14
+            }
+          },
+          {
+            "ciudad": "Rionegro",
+            "lat": 6.155,
+            "lng": -75.374,
+            "vacantes": 20,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 5,
+              "Administración de Empresas": 7,
+              "Negocios y Relaciones Internacionales": 3,
+              "Contaduría Pública": 5
+            }
+          },
+          {
+            "ciudad": "Armenia",
+            "lat": 4.534,
+            "lng": -75.681,
+            "vacantes": 19,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 7,
+              "Administración de Empresas": 8,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Envigado",
+            "lat": 6.171,
+            "lng": -75.587,
+            "vacantes": 18,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 7,
+              "Negocios y Relaciones Internacionales": 2,
+              "Contaduría Pública": 5,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Neiva",
+            "lat": 2.927,
+            "lng": -75.282,
+            "vacantes": 18,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 7,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 6,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Santa Marta",
+            "lat": 11.241,
+            "lng": -74.205,
+            "vacantes": 16,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 6,
+              "Administración de Empresas": 5,
+              "Contaduría Pública": 5
+            }
+          },
+          {
+            "ciudad": "Buenaventura",
+            "lat": 3.882,
+            "lng": -77.031,
+            "vacantes": 15,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 7,
+              "Negocios y Relaciones Internacionales": 2,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Cajicá",
+            "lat": 4.918,
+            "lng": -74.028,
+            "vacantes": 15,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2,
+              "Administración de Empresas": 5,
+              "Contaduría Pública": 8
+            }
+          },
+          {
+            "ciudad": "Tocancipá",
+            "lat": 4.965,
+            "lng": -73.913,
+            "vacantes": 15,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2,
+              "Administración de Empresas": 4,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 8
+            }
+          },
+          {
+            "ciudad": "La Estrella",
+            "lat": 6.157,
+            "lng": -75.643,
+            "vacantes": 14,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 8
+            }
+          },
+          {
+            "ciudad": "Valledupar",
+            "lat": 10.463,
+            "lng": -73.253,
+            "vacantes": 14,
+            "porPrograma": {
+              "Administración de Empresas": 6,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 6,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Girón",
+            "lat": 7.073,
+            "lng": -73.169,
+            "vacantes": 13,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 9
+            }
+          },
+          {
+            "ciudad": "Manizales",
+            "lat": 5.07,
+            "lng": -75.517,
+            "vacantes": 13,
+            "porPrograma": {
+              "Administración de Empresas": 6,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 6
+            }
+          },
+          {
+            "ciudad": "Pasto",
+            "lat": 1.213,
+            "lng": -77.281,
+            "vacantes": 13,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 8,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Tunja",
+            "lat": 5.535,
+            "lng": -73.367,
+            "vacantes": 13,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 10
+            }
+          },
+          {
+            "ciudad": "Palmira",
+            "lat": 3.539,
+            "lng": -76.303,
+            "vacantes": 12,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 4,
+              "Administración de Empresas": 4,
+              "Contaduría Pública": 3,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Madrid",
+            "lat": 4.732,
+            "lng": -74.264,
+            "vacantes": 11,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2,
+              "Administración de Empresas": 5,
+              "Contaduría Pública": 1,
+              "Economía": 3
+            }
+          },
+          {
+            "ciudad": "Sabaneta",
+            "lat": 6.151,
+            "lng": -75.616,
+            "vacantes": 11,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 4,
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 4
+            }
+          },
+          {
+            "ciudad": "Siberia",
+            "lat": 4.763,
+            "lng": -74.152,
+            "vacantes": 11,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 3,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 4
+            }
+          },
+          {
+            "ciudad": "Popayán",
+            "lat": 2.444,
+            "lng": -76.614,
+            "vacantes": 10,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 4,
+              "Administración de Empresas": 2,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Zipaquirá",
+            "lat": 5.022,
+            "lng": -74.004,
+            "vacantes": 10,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 4,
+              "Administración de Empresas": 4,
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "Floridablanca",
+            "lat": 7.064,
+            "lng": -73.09,
+            "vacantes": 8,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2,
+              "Administración de Empresas": 2,
+              "Contaduría Pública": 4
+            }
+          },
+          {
+            "ciudad": "Barrancabermeja",
+            "lat": 7.065,
+            "lng": -73.854,
+            "vacantes": 7,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 6
+            }
+          },
+          {
+            "ciudad": "Girardota",
+            "lat": 6.377,
+            "lng": -75.444,
+            "vacantes": 7,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 1,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 4
+            }
+          },
+          {
+            "ciudad": "Piedecuesta",
+            "lat": 6.987,
+            "lng": -73.05,
+            "vacantes": 7,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Girardot",
+            "lat": 4.303,
+            "lng": -74.803,
+            "vacantes": 6,
+            "porPrograma": {
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Pitalito",
+            "lat": 1.853,
+            "lng": -76.051,
+            "vacantes": 6,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2,
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Riohacha",
+            "lat": 11.544,
+            "lng": -72.907,
+            "vacantes": 6,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 2,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "Bello",
+            "lat": 6.337,
+            "lng": -75.558,
+            "vacantes": 5,
+            "porPrograma": {
+              "Administración de Empresas": 2,
+              "Contaduría Pública": 2,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Buga",
+            "lat": 3.9,
+            "lng": -76.298,
+            "vacantes": 5,
+            "porPrograma": {
+              "Administración de Empresas": 1,
+              "Contaduría Pública": 4
+            }
+          },
+          {
+            "ciudad": "Tenjo",
+            "lat": 4.872,
+            "lng": -74.144,
+            "vacantes": 5,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Contaduría Pública": 4
+            }
+          },
+          {
+            "ciudad": "Caldas",
+            "lat": 6.091,
+            "lng": -75.636,
+            "vacantes": 4,
+            "porPrograma": {
+              "Administración de Empresas": 1,
+              "Negocios y Relaciones Internacionales": 2,
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Candelaria",
+            "lat": 3.408,
+            "lng": -76.349,
+            "vacantes": 4,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 3,
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Copacabana",
+            "lat": 6.349,
+            "lng": -75.509,
+            "vacantes": 4,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Galapa",
+            "lat": 10.898,
+            "lng": -74.886,
+            "vacantes": 4,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 3
+            }
+          },
+          {
+            "ciudad": "La Ceja",
+            "lat": 6.031,
+            "lng": -75.431,
+            "vacantes": 4,
+            "porPrograma": {
+              "Administración de Empresas": 1,
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Malambo",
+            "lat": 10.859,
+            "lng": -74.774,
+            "vacantes": 4,
+            "porPrograma": {
+              "Administración de Empresas": 2,
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Soacha",
+            "lat": 4.579,
+            "lng": -74.217,
+            "vacantes": 4,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 1,
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "Soledad",
+            "lat": 10.917,
+            "lng": -74.765,
+            "vacantes": 4,
+            "porPrograma": {
+              "Administración de Empresas": 3,
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Dosquebradas",
+            "lat": 4.839,
+            "lng": -75.668,
+            "vacantes": 3,
+            "porPrograma": {
+              "Administración de Empresas": 1,
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "Duitama",
+            "lat": 5.827,
+            "lng": -73.033,
+            "vacantes": 3,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 2
+            }
+          },
+          {
+            "ciudad": "Facatativá",
+            "lat": 4.813,
+            "lng": -74.354,
+            "vacantes": 3,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 1,
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Fusagasugá",
+            "lat": 4.337,
+            "lng": -74.364,
+            "vacantes": 3,
+            "porPrograma": {
+              "Contaduría Pública": 3
+            }
+          },
+          {
+            "ciudad": "Guarne",
+            "lat": 6.279,
+            "lng": -75.443,
+            "vacantes": 3,
+            "porPrograma": {
+              "Negocios y Relaciones Internacionales": 1,
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "Quibdó",
+            "lat": 5.692,
+            "lng": -76.658,
+            "vacantes": 3,
+            "porPrograma": {
+              "Administración de Empresas": 3
+            }
+          },
+          {
+            "ciudad": "Villeta",
+            "lat": 5.013,
+            "lng": -74.473,
+            "vacantes": 3,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 2
+            }
+          },
+          {
+            "ciudad": "Yopal",
+            "lat": 5.337,
+            "lng": -72.395,
+            "vacantes": 3,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 2
+            }
+          },
+          {
+            "ciudad": "Barbosa",
+            "lat": 6.438,
+            "lng": -75.333,
+            "vacantes": 2,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2
+            }
+          },
+          {
+            "ciudad": "Florencia",
+            "lat": 1.614,
+            "lng": -75.606,
+            "vacantes": 2,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 2
+            }
+          },
+          {
+            "ciudad": "La Calera",
+            "lat": 4.721,
+            "lng": -73.968,
+            "vacantes": 2,
+            "porPrograma": {
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "La Dorada",
+            "lat": 5.454,
+            "lng": -74.664,
+            "vacantes": 2,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Lebrija",
+            "lat": 7.113,
+            "lng": -73.218,
+            "vacantes": 2,
+            "porPrograma": {
+              "Administración de Empresas": 2
+            }
+          },
+          {
+            "ciudad": "Leticia",
+            "lat": -4.215,
+            "lng": -69.94,
+            "vacantes": 2,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Santa Rosa de Osos",
+            "lat": 6.645,
+            "lng": -75.46,
+            "vacantes": 2,
+            "porPrograma": {
+              "Contaduría Pública": 2
+            }
+          },
+          {
+            "ciudad": "Sincelejo",
+            "lat": 9.304,
+            "lng": -75.398,
+            "vacantes": 2,
+            "porPrograma": {
+              "Administración de Empresas": 1,
+              "Economía": 1
+            }
+          },
+          {
+            "ciudad": "Tuluá",
+            "lat": 4.085,
+            "lng": -76.195,
+            "vacantes": 2,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1,
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Apartadó",
+            "lat": 7.883,
+            "lng": -76.625,
+            "vacantes": 1,
+            "porPrograma": {
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Cartago",
+            "lat": 4.747,
+            "lng": -75.912,
+            "vacantes": 1,
+            "porPrograma": {
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "El Cerrito",
+            "lat": 3.685,
+            "lng": -76.313,
+            "vacantes": 1,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1
+            }
+          },
+          {
+            "ciudad": "Ginebra",
+            "lat": 3.724,
+            "lng": -76.268,
+            "vacantes": 1,
+            "porPrograma": {
+              "Contaduría Pública": 1
+            }
+          },
+          {
+            "ciudad": "Mocoa",
+            "lat": 1.152,
+            "lng": -76.648,
+            "vacantes": 1,
+            "porPrograma": {
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Puerto Gaitán",
+            "lat": 4.314,
+            "lng": -72.082,
+            "vacantes": 1,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1
+            }
+          },
+          {
+            "ciudad": "Riosucio",
+            "lat": 5.421,
+            "lng": -75.703,
+            "vacantes": 1,
+            "porPrograma": {
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Sabanalarga",
+            "lat": 10.631,
+            "lng": -74.921,
+            "vacantes": 1,
+            "porPrograma": {
+              "Administración de Empresas": 1
+            }
+          },
+          {
+            "ciudad": "Sogamoso",
+            "lat": 5.715,
+            "lng": -72.933,
+            "vacantes": 1,
+            "porPrograma": {
+              "Finanzas y Comercio Internacional": 1
+            }
+          }
+        ],
+        "remoto": {
+          "total": 21,
+          "porPrograma": {
+            "Finanzas y Comercio Internacional": 7,
+            "Administración de Empresas": 4,
+            "Negocios y Relaciones Internacionales": 4,
+            "Contaduría Pública": 3,
+            "Economía": 3
+          }
+        },
+        "cobertura": "4.887 de 5.065 vacantes (96%) en 81 municipios georreferenciados. Ubicación aproximada del casco urbano. 21 remotas y 87 sin ciudad no se ubican en el mapa."
+      },
+      "insights": {
+        "vacantes": [
+          "Contaduría Pública y Administración de Empresas suman el 60% de las vacantes analizadas (1.566 y 1.469 de 5.065).",
+          "Economía registra 217 vacantes, el 4% del total de la facultad.",
+          "El 60% de las vacantes publica salario (3.040 de 5.065); el resto lo declara confidencial o a convenir.",
+          "El 14% de las vacantes de la base incluye la descripción del cargo; las competencias se calculan sobre esas vacantes."
+        ],
+        "salarios": [
+          "La mediana más alta es la de Administración de Empresas ($3,8M) y la más baja la de Contaduría Pública ($3,25M): una diferencia de $0,55M al mes.",
+          "470 vacantes (15% de las que publican salario) ofrecen más de $6M al mes.",
+          "En Administración de Empresas el promedio ($4,6M) supera la mediana ($3,8M): un grupo de vacantes con salarios superiores eleva el promedio."
+        ],
+        "ciudades": [
+          "Bogotá concentra el 59% de las vacantes con ciudad identificada; Medellín el 11% y Cali el 6%.",
+          "Fuera de las cinco ciudades principales hay 902 vacantes (18%) repartidas en 138 municipios.",
+          "21 vacantes son remotas (menos del 1%); Finanzas y Comercio Internacional reúne 7 de ellas."
+        ],
+        "modalidad": [
+          "Presencial 48%, híbrido 34%, remoto 18% entre las 247 vacantes que indican modalidad."
+        ],
+        "competencias": [
+          "\"Organización y planificación\" es la competencia blanda más mencionada en 3 de 5 programas.",
+          "Excel u ofimática aparece entre las 10 competencias más mencionadas en 5 de 5 programas."
+        ]
+      }
+    };
+
+    const feedsIndiceData = {
+      "resumen": [
+        {
+          "programa": "Finanzas y Comercio Internacional",
+          "digital": 3.99,
+          "laboral": 56.61,
+          "indice": 60.6,
+          "clasificacion": "Oportunidad de Crecimiento",
+          "clase": "pill-growth"
+        },
+        {
+          "programa": "Administración de Empresas",
+          "digital": 16.35,
+          "laboral": 3.5,
+          "indice": 19.85,
+          "clasificacion": "Saturación",
+          "clase": "pill-saturation"
+        },
+        {
+          "programa": "Negocios y Relaciones Internacionales",
+          "digital": 7.74,
+          "laboral": 7.62,
+          "indice": 15.36,
+          "clasificacion": "Nicho",
+          "clase": "pill-niche"
+        },
+        {
+          "programa": "Contaduría Pública",
+          "digital": 0.78,
+          "laboral": 5.99,
+          "indice": 6.77,
+          "clasificacion": "Saturación",
+          "clase": "pill-saturation"
+        },
+        {
+          "programa": "Economía",
+          "digital": 1.74,
+          "laboral": 4.98,
+          "indice": 6.72,
+          "clasificacion": "Saturación",
+          "clase": "pill-saturation"
+        }
+      ],
+      "hallazgos": [
+        "Finanzas y Comercio Internacional es el programa de la facultad en \"Oportunidad de Crecimiento\" (60.6): la base registra 1.226 vacantes para 1.516 graduados anuales, una absorción de 81%.",
+        "Administración de Empresas (19.9), Contaduría Pública (6.8) y Economía (6.7) se ubican en \"Saturación\", categoría que corresponde a una absorción igual o menor a 10%: 1.469 vacantes para 29.374 graduados (5%), 1.566 para 18.303 (9%) y 217 para 3.053 (7%), respectivamente.",
+        "Negocios y Relaciones Internacionales se ubica en \"Nicho\" (15.4), con 587 vacantes para 5.390 graduados anuales (11%). En Administración de Empresas, el Puntaje Digital (16.4) representa el 82% del índice, por los 54.5 puntos de tendencia que registra el programa."
+      ],
+      "insightsDigital": [
+        "Administración de Empresas registra 54.5 puntos de tendencia, el valor más alto de los programas analizados en el proyecto, seguida en la facultad por Negocios y Relaciones Internacionales (25.8) y Finanzas y Comercio Internacional (13.3).",
+        "Economía (5.8) y Contaduría Pública (2.6) registran los valores más bajos de la facultad. La medición corresponde a la frase \"Estudiar\" más el nombre del programa, por lo que no incluye búsquedas por cargo o por área profesional.",
+        "En Administración de Empresas, el Puntaje Digital (16.4) representa el 82% de su índice (19.9). En los demás programas de la facultad, el componente laboral explica la mayor parte del resultado."
+      ],
+      "insightsLaboral": [
+        "Finanzas y Comercio Internacional registra 1.226 vacantes para 1.516 graduados anuales (81%). Las vacantes con descripción mencionan crédito y cartera (30%), inversiones y banca (27%) y tesorería (24%).",
+        "Administración de Empresas y Contaduría Pública registran los mayores volúmenes de vacantes de la facultad (1.469 y 1.566), frente a 29.374 y 18.303 graduados anuales; la absorción resultante es de 5% y 9%.",
+        "Negocios y Relaciones Internacionales (587 vacantes, 5.390 graduados, 11%) y Economía (217 vacantes, 3.053 graduados, 7%) completan la facultad. En Economía, el 50% de las vacantes con descripción menciona análisis de datos y estadística."
+      ],
+      "recomendaciones": [
+        {
+          "tipo": "VISIBILIZAR",
+          "color": "#1178b5",
+          "titulo": "Finanzas y Comercio Internacional - posicionamiento",
+          "texto": "Oportunidad de Crecimiento (81% de absorción). Presentar las dos rutas que registran las vacantes: finanzas (crédito, tesorería, análisis financiero) y comercio exterior (importaciones, exportaciones, aduanas), con un salario mediano de $3,5M."
+        },
+        {
+          "tipo": "DIFERENCIAR",
+          "color": "#ea580c",
+          "titulo": "Administración de Empresas y Contaduría Pública",
+          "texto": "Saturación (5% y 9% de absorción). Comunicar los campos que mencionan las vacantes: en Administración, gestión comercial, compras, logística y talento humano; en Contaduría, impuestos (60%), auditoría (34%) y NIIF (27%)."
+        },
+        {
+          "tipo": "ESPECIALIZAR",
+          "color": "#272f6f",
+          "titulo": "Negocios y Relaciones Internacionales",
+          "texto": "Nicho (11% de absorción). Comunicar el desarrollo de negocios (33%), la negociación internacional (30%) y la gestión de cuentas clave, junto con el uso del inglés (18% de las vacantes con descripción)."
+        },
+        {
+          "tipo": "REPOSICIONAR",
+          "color": "#0e7490",
+          "titulo": "Economía - campos de análisis",
+          "texto": "Saturación (7% de absorción). Presentar la relación del programa con el análisis de datos (50%) y la inteligencia de negocios (37%), y con herramientas como Excel, Power BI y R, Stata o SAS que registran las vacantes."
+        }
+      ]
+    };
+
+    const posgradosData = {
+      "kpis": [
+        {
+          "valor": 1497,
+          "sufijo": "",
+          "label": "vacantes únicas mencionan un posgrado (Computrabajo, elempleo y Magneto)"
+        },
+        {
+          "valor": 87,
+          "sufijo": "%",
+          "label": "lo exigen como requisito (1.301 vacantes); el resto lo indica como deseable"
+        },
+        {
+          "valor": 59,
+          "sufijo": "%",
+          "label": "especifican el área del posgrado (889 vacantes)"
+        },
+        {
+          "valor": 56,
+          "sufijo": "%",
+          "label": "se publican en Bogotá (832 vacantes)"
+        }
+      ],
+      "niveles": [
+        {
+          "nivel": "Especialización",
+          "vacantes": 1068,
+          "pct": 71.3
+        },
+        {
+          "nivel": "Maestría",
+          "vacantes": 532,
+          "pct": 35.5
+        },
+        {
+          "nivel": "Doctorado",
+          "vacantes": 99,
+          "pct": 6.6
+        },
+        {
+          "nivel": "Posgrado sin nivel",
+          "vacantes": 266,
+          "pct": 17.8
+        }
+      ],
+      "familias": [
+        {
+          "familia": "Seguridad y Salud en el Trabajo",
+          "vacantes": 121,
+          "esp": 95,
+          "mae": 8,
+          "requerido": 98,
+          "salario": 4250000.0,
+          "salN": 87,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (50)",
+            "Medellín (20)",
+            "Cartagena (6)"
+          ]
+        },
+        {
+          "familia": "Finanzas",
+          "vacantes": 89,
+          "esp": 85,
+          "mae": 42,
+          "requerido": 74,
+          "salario": 6000000.0,
+          "salN": 50,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (54)",
+            "Medellín (10)",
+            "Cali (5)"
+          ]
+        },
+        {
+          "familia": "Especialidades médicas",
+          "vacantes": 88,
+          "esp": 95,
+          "mae": 11,
+          "requerido": 100,
+          "salario": 9033152.5,
+          "salN": 34,
+          "estado": "Medicina",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (35)",
+            "Medellín (16)",
+            "Florencia (3)"
+          ]
+        },
+        {
+          "familia": "Gerencia / gestión de proyectos",
+          "vacantes": 83,
+          "esp": 88,
+          "mae": 36,
+          "requerido": 77,
+          "salario": 5000000.0,
+          "salN": 33,
+          "estado": "Sí",
+          "oferta": "Esp. Gerencia de Proyectos en Ingeniería · Esp. Gerencia de Proyectos Agropecuarios Sostenibles",
+          "ciudades": [
+            "Bogotá (55)",
+            "Medellín (7)",
+            "Barranquilla (3)"
+          ]
+        },
+        {
+          "familia": "Mercadeo y marketing digital",
+          "vacantes": 65,
+          "esp": 72,
+          "mae": 18,
+          "requerido": 63,
+          "salario": 5132450.0,
+          "salN": 32,
+          "estado": "Sí",
+          "oferta": "Esp. E-Commerce y Marketing Digital",
+          "ciudades": [
+            "Bogotá (45)",
+            "Medellín (11)",
+            "Cali (4)"
+          ]
+        },
+        {
+          "familia": "Administración y gerencia de empresas",
+          "vacantes": 61,
+          "esp": 72,
+          "mae": 48,
+          "requerido": 85,
+          "salario": 7300000.0,
+          "salN": 33,
+          "estado": "Relacionada",
+          "oferta": "Esp. Emprendimiento y Desarrollo de Negocios",
+          "ciudades": [
+            "Bogotá (33)",
+            "Medellín (10)",
+            "Envigado (3)"
+          ]
+        },
+        {
+          "familia": "Auditoría y gerencia en salud",
+          "vacantes": 60,
+          "esp": 82,
+          "mae": 18,
+          "requerido": 93,
+          "salario": 4840000.0,
+          "salN": 35,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (43)",
+            "Barranquilla (3)",
+            "Medellín (2)"
+          ]
+        },
+        {
+          "familia": "Educación y docencia",
+          "vacantes": 59,
+          "esp": 61,
+          "mae": 47,
+          "requerido": 83,
+          "salario": 4250000.0,
+          "salN": 35,
+          "estado": "Sí",
+          "oferta": "Maestría en Docencia · Maestría en Didáctica de las Lenguas · Maestría en Diseño y Gestión de Escenarios Virtuales de Aprendizaje",
+          "ciudades": [
+            "Bogotá (28)",
+            "Anolaima (5)",
+            "Facatativá (5)"
+          ]
+        },
+        {
+          "familia": "Derecho",
+          "vacantes": 57,
+          "esp": 77,
+          "mae": 28,
+          "requerido": 93,
+          "salario": 5000000.0,
+          "salN": 34,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (42)",
+            "Medellín (7)",
+            "Armenia (2)"
+          ]
+        },
+        {
+          "familia": "TI, telecomunicaciones y redes",
+          "vacantes": 50,
+          "esp": 84,
+          "mae": 44,
+          "requerido": 84,
+          "salario": 5000000.0,
+          "salN": 20,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (37)",
+            "Cali (2)",
+            "Medellín (2)"
+          ]
+        },
+        {
+          "familia": "Tributaria e impuestos",
+          "vacantes": 44,
+          "esp": 82,
+          "mae": 20,
+          "requerido": 66,
+          "salario": 5000000.0,
+          "salN": 31,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (33)",
+            "Cali (2)",
+            "Barranquilla (2)"
+          ]
+        },
+        {
+          "familia": "Contabilidad, auditoría y control interno",
+          "vacantes": 41,
+          "esp": 78,
+          "mae": 15,
+          "requerido": 80,
+          "salario": 4250000.0,
+          "salN": 30,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (25)",
+            "Medellín (2)",
+            "Cali (2)"
+          ]
+        },
+        {
+          "familia": "Gestión del talento humano",
+          "vacantes": 40,
+          "esp": 72,
+          "mae": 18,
+          "requerido": 82,
+          "salario": 4830000.0,
+          "salN": 25,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (24)",
+            "Valledupar (4)",
+            "Cúcuta (2)"
+          ]
+        },
+        {
+          "familia": "Calidad y sistemas de gestión",
+          "vacantes": 36,
+          "esp": 86,
+          "mae": 8,
+          "requerido": 83,
+          "salario": 4250000.0,
+          "salN": 28,
+          "estado": "Relacionada",
+          "oferta": "Esp. Sistemas de Calidad e Inocuidad en Alimentos",
+          "ciudades": [
+            "Bogotá (17)",
+            "Medellín (5)",
+            "Cali (3)"
+          ]
+        },
+        {
+          "familia": "Logística y cadena de suministro",
+          "vacantes": 26,
+          "esp": 73,
+          "mae": 19,
+          "requerido": 58,
+          "salario": 6635442.5,
+          "salN": 12,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (10)",
+            "Cali (2)",
+            "Rionegro (2)"
+          ]
+        },
+        {
+          "familia": "Analítica, datos e IA",
+          "vacantes": 26,
+          "esp": 69,
+          "mae": 54,
+          "requerido": 85,
+          "salario": 5750000.0,
+          "salN": 13,
+          "estado": "Sí",
+          "oferta": "Esp. Análisis Estadístico para Ciencia de Datos · Maestría en Inteligencia Artificial",
+          "ciudades": [
+            "Bogotá (20)",
+            "Cali (2)",
+            "Medellín (2)"
+          ]
+        },
+        {
+          "familia": "Ambiental, energía y sostenibilidad",
+          "vacantes": 24,
+          "esp": 75,
+          "mae": 42,
+          "requerido": 79,
+          "salario": 4250000.0,
+          "salN": 12,
+          "estado": "Sí",
+          "oferta": "Esp. Gestión Energética y Ambiental",
+          "ciudades": [
+            "Bogotá (14)",
+            "Facatativá (2)",
+            "Medellín (1)"
+          ]
+        },
+        {
+          "familia": "Ciencias básicas",
+          "vacantes": 23,
+          "esp": 65,
+          "mae": 52,
+          "requerido": 91,
+          "salario": 4250000.0,
+          "salN": 20,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (8)",
+            "Anolaima (3)",
+            "Facatativá (3)"
+          ]
+        },
+        {
+          "familia": "Estructuras, geotecnia y vías",
+          "vacantes": 22,
+          "esp": 59,
+          "mae": 41,
+          "requerido": 95,
+          "salario": 6750000.0,
+          "salN": 12,
+          "estado": "Sí",
+          "oferta": "Esp. Estructuras · Esp. Infraestructura Vial · Esp. Infraestructura Hidráulica",
+          "ciudades": [
+            "Bogotá (9)",
+            "Medellín (3)",
+            "Cali (3)"
+          ]
+        },
+        {
+          "familia": "Ciberseguridad",
+          "vacantes": 12,
+          "esp": 83,
+          "mae": 50,
+          "requerido": 92,
+          "salario": 5000000.0,
+          "salN": 5,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (9)",
+            "Medellín (2)",
+            "Popayán (1)"
+          ]
+        },
+        {
+          "familia": "Negocios internacionales",
+          "vacantes": 12,
+          "esp": 83,
+          "mae": 8,
+          "requerido": 75,
+          "salario": 7000000.0,
+          "salN": 7,
+          "estado": "Relacionada",
+          "oferta": "Esp. Internacionalización de Organizaciones",
+          "ciudades": [
+            "Bogotá (6)",
+            "Medellín (3)",
+            "Envigado (1)"
+          ]
+        },
+        {
+          "familia": "Epidemiología y salud pública",
+          "vacantes": 11,
+          "esp": 45,
+          "mae": 45,
+          "requerido": 82,
+          "salario": 4625000.0,
+          "salN": 6,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (5)",
+            "Villavicencio (2)",
+            "Pereira (1)"
+          ]
+        },
+        {
+          "familia": "Psicología clínica y salud mental",
+          "vacantes": 10,
+          "esp": 30,
+          "mae": 80,
+          "requerido": 100,
+          "salario": null,
+          "salN": 4,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (4)",
+            "Cali (2)",
+            "Ibagué (2)"
+          ]
+        },
+        {
+          "familia": "Gestión del riesgo y emergencias",
+          "vacantes": 9,
+          "esp": 100,
+          "mae": 33,
+          "requerido": 100,
+          "salario": 6974593.0,
+          "salN": 6,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Medellín (4)",
+            "Bogotá (4)",
+            "Pereira (1)"
+          ]
+        },
+        {
+          "familia": "Odontología especializada",
+          "vacantes": 7,
+          "esp": 100,
+          "mae": 14,
+          "requerido": 100,
+          "salario": null,
+          "salN": 3,
+          "estado": "Medicina",
+          "oferta": "",
+          "ciudades": [
+            "Medellín (4)",
+            "Facatativá (1)",
+            "Bogotá (1)"
+          ]
+        },
+        {
+          "familia": "Economía",
+          "vacantes": 6,
+          "esp": 17,
+          "mae": 17,
+          "requerido": 100,
+          "salario": 5000000.0,
+          "salN": 5,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (6)"
+          ]
+        },
+        {
+          "familia": "Mantenimiento",
+          "vacantes": 5,
+          "esp": 80,
+          "mae": 20,
+          "requerido": 60,
+          "salario": null,
+          "salN": 1,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (3)",
+            "Cartagena (1)",
+            "Bucaramanga (1)"
+          ]
+        },
+        {
+          "familia": "Sistemas de información geográfica",
+          "vacantes": 4,
+          "esp": 100,
+          "mae": 75,
+          "requerido": 100,
+          "salario": null,
+          "salN": 1,
+          "estado": "No",
+          "oferta": "",
+          "ciudades": [
+            "Bogotá (3)",
+            "Medellín (1)"
+          ]
+        }
+      ],
+      "campos": [
+        {
+          "item": "Salud",
+          "vacantes": 396
+        },
+        {
+          "item": "Administración y gerencia",
+          "vacantes": 389
+        },
+        {
+          "item": "Ingeniería",
+          "vacantes": 186
+        },
+        {
+          "item": "Educación",
+          "vacantes": 172
+        },
+        {
+          "item": "TI, datos y analítica",
+          "vacantes": 70
+        },
+        {
+          "item": "Finanzas, economía y contaduría",
+          "vacantes": 65
+        },
+        {
+          "item": "Psicología",
+          "vacantes": 42
+        },
+        {
+          "item": "Derecho",
+          "vacantes": 27
+        },
+        {
+          "item": "Ambiental y agro",
+          "vacantes": 13
+        },
+        {
+          "item": "Ciencias sociales y humanas",
+          "vacantes": 12
+        }
+      ],
+      "competencias": [
+        {
+          "item": "Liderazgo",
+          "vacantes": 510
+        },
+        {
+          "item": "Normatividad / regulación",
+          "vacantes": 270
+        },
+        {
+          "item": "Finanzas / presupuesto",
+          "vacantes": 237
+        },
+        {
+          "item": "Auditoría",
+          "vacantes": 236
+        },
+        {
+          "item": "Gestión de proyectos",
+          "vacantes": 193
+        },
+        {
+          "item": "Seguridad y salud en el trabajo",
+          "vacantes": 189
+        },
+        {
+          "item": "Excel",
+          "vacantes": 184
+        },
+        {
+          "item": "Docencia",
+          "vacantes": 181
+        },
+        {
+          "item": "Inglés",
+          "vacantes": 168
+        },
+        {
+          "item": "Negociación",
+          "vacantes": 148
+        }
+      ],
+      "contrato": [
+        {
+          "tipo": "Término indefinido",
+          "valor": 583
+        },
+        {
+          "tipo": "Término fijo",
+          "valor": 435
+        },
+        {
+          "tipo": "Obra o labor",
+          "valor": 305
+        },
+        {
+          "tipo": "Prestación de servicios",
+          "valor": 143
+        },
+        {
+          "tipo": "Otro",
+          "valor": 26
+        },
+        {
+          "tipo": "Contrato de aprendizaje",
+          "valor": 2
+        },
+        {
+          "tipo": "Contrato ocasional de trabajo",
+          "valor": 2
+        },
+        {
+          "tipo": "Temporal",
+          "valor": 1
+        }
+      ],
+      "modalidad": [
+        {
+          "tipo": "No especificada",
+          "valor": 1063
+        },
+        {
+          "tipo": "Presencial",
+          "valor": 178
+        },
+        {
+          "tipo": "Remoto",
+          "valor": 134
+        },
+        {
+          "tipo": "Híbrido",
+          "valor": 122
+        }
+      ],
+      "experiencia": [
+        {
+          "rango": "Sin dato",
+          "vacantes": 100
+        },
+        {
+          "rango": "0 a 1 año",
+          "vacantes": 179
+        },
+        {
+          "rango": "2 a 3 años",
+          "vacantes": 667
+        },
+        {
+          "rango": "4 a 5 años",
+          "vacantes": 391
+        },
+        {
+          "rango": "6 años o más",
+          "vacantes": 160
+        }
+      ],
+      "portales": [
+        {
+          "portal": "elempleo",
+          "vacantes": 718
+        },
+        {
+          "portal": "Computrabajo",
+          "vacantes": 603
+        },
+        {
+          "portal": "Magneto",
+          "vacantes": 176
+        }
+      ],
+      "mapa": {
+        "ciudades": [
+          {
+            "ciudad": "Bogotá",
+            "lat": 4.711,
+            "lng": -74.072,
+            "vacantes": 832
+          },
+          {
+            "ciudad": "Medellín",
+            "lat": 6.244,
+            "lng": -75.581,
+            "vacantes": 146
+          },
+          {
+            "ciudad": "Cali",
+            "lat": 3.452,
+            "lng": -76.532,
+            "vacantes": 83
+          },
+          {
+            "ciudad": "Barranquilla",
+            "lat": 10.964,
+            "lng": -74.796,
+            "vacantes": 36
+          },
+          {
+            "ciudad": "Bucaramanga",
+            "lat": 7.119,
+            "lng": -73.122,
+            "vacantes": 26
+          },
+          {
+            "ciudad": "Cartagena",
+            "lat": 10.391,
+            "lng": -75.479,
+            "vacantes": 26
+          },
+          {
+            "ciudad": "Pereira",
+            "lat": 4.813,
+            "lng": -75.696,
+            "vacantes": 19
+          },
+          {
+            "ciudad": "Villavicencio",
+            "lat": 4.142,
+            "lng": -73.627,
+            "vacantes": 16
+          },
+          {
+            "ciudad": "Cúcuta",
+            "lat": 7.894,
+            "lng": -72.508,
+            "vacantes": 14
+          },
+          {
+            "ciudad": "Ibagué",
+            "lat": 4.438,
+            "lng": -75.232,
+            "vacantes": 14
+          },
+          {
+            "ciudad": "Duitama",
+            "lat": 5.827,
+            "lng": -73.033,
+            "vacantes": 12
+          },
+          {
+            "ciudad": "Facatativá",
+            "lat": 4.813,
+            "lng": -74.354,
+            "vacantes": 11
+          },
+          {
+            "ciudad": "Rionegro",
+            "lat": 6.155,
+            "lng": -75.374,
+            "vacantes": 11
+          },
+          {
+            "ciudad": "Valledupar",
+            "lat": 10.463,
+            "lng": -73.253,
+            "vacantes": 10
+          },
+          {
+            "ciudad": "Armenia",
+            "lat": 4.534,
+            "lng": -75.681,
+            "vacantes": 9
+          },
+          {
+            "ciudad": "Envigado",
+            "lat": 6.171,
+            "lng": -75.587,
+            "vacantes": 9
+          },
+          {
+            "ciudad": "Neiva",
+            "lat": 2.927,
+            "lng": -75.282,
+            "vacantes": 9
+          },
+          {
+            "ciudad": "Funza",
+            "lat": 4.716,
+            "lng": -74.211,
+            "vacantes": 8
+          },
+          {
+            "ciudad": "Manizales",
+            "lat": 5.07,
+            "lng": -75.517,
+            "vacantes": 8
+          },
+          {
+            "ciudad": "Montería",
+            "lat": 8.748,
+            "lng": -75.881,
+            "vacantes": 8
+          },
+          {
+            "ciudad": "Tocancipá",
+            "lat": 4.965,
+            "lng": -73.913,
+            "vacantes": 8
+          },
+          {
+            "ciudad": "Chía",
+            "lat": 4.861,
+            "lng": -74.058,
+            "vacantes": 7
+          },
+          {
+            "ciudad": "Sabaneta",
+            "lat": 6.151,
+            "lng": -75.616,
+            "vacantes": 7
+          },
+          {
+            "ciudad": "Itagüí",
+            "lat": 6.184,
+            "lng": -75.599,
+            "vacantes": 6
+          },
+          {
+            "ciudad": "Palmira",
+            "lat": 3.539,
+            "lng": -76.303,
+            "vacantes": 6
+          },
+          {
+            "ciudad": "Popayán",
+            "lat": 2.444,
+            "lng": -76.614,
+            "vacantes": 6
+          },
+          {
+            "ciudad": "Soacha",
+            "lat": 4.579,
+            "lng": -74.217,
+            "vacantes": 6
+          },
+          {
+            "ciudad": "Florencia",
+            "lat": 1.614,
+            "lng": -75.606,
+            "vacantes": 5
+          },
+          {
+            "ciudad": "Pasto",
+            "lat": 1.213,
+            "lng": -77.281,
+            "vacantes": 5
+          },
+          {
+            "ciudad": "Sogamoso",
+            "lat": 5.715,
+            "lng": -72.933,
+            "vacantes": 5
+          },
+          {
+            "ciudad": "Yumbo",
+            "lat": 3.585,
+            "lng": -76.495,
+            "vacantes": 5
+          },
+          {
+            "ciudad": "Barrancabermeja",
+            "lat": 7.065,
+            "lng": -73.854,
+            "vacantes": 4
+          },
+          {
+            "ciudad": "Bello",
+            "lat": 6.337,
+            "lng": -75.558,
+            "vacantes": 4
+          },
+          {
+            "ciudad": "Cajicá",
+            "lat": 4.918,
+            "lng": -74.028,
+            "vacantes": 4
+          },
+          {
+            "ciudad": "Guarne",
+            "lat": 6.279,
+            "lng": -75.443,
+            "vacantes": 4
+          },
+          {
+            "ciudad": "Mosquera",
+            "lat": 4.706,
+            "lng": -74.23,
+            "vacantes": 4
+          },
+          {
+            "ciudad": "Santa Marta",
+            "lat": 11.241,
+            "lng": -74.205,
+            "vacantes": 4
+          },
+          {
+            "ciudad": "Buga",
+            "lat": 3.9,
+            "lng": -76.298,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Cota",
+            "lat": 4.809,
+            "lng": -74.103,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Girardot",
+            "lat": 4.303,
+            "lng": -74.803,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Girardota",
+            "lat": 6.377,
+            "lng": -75.444,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Girón",
+            "lat": 7.073,
+            "lng": -73.169,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Malambo",
+            "lat": 10.859,
+            "lng": -74.774,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Riohacha",
+            "lat": 11.544,
+            "lng": -72.907,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Sincelejo",
+            "lat": 9.304,
+            "lng": -75.398,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Yopal",
+            "lat": 5.337,
+            "lng": -72.395,
+            "vacantes": 3
+          },
+          {
+            "ciudad": "Buenaventura",
+            "lat": 3.882,
+            "lng": -77.031,
+            "vacantes": 2
+          },
+          {
+            "ciudad": "Madrid",
+            "lat": 4.732,
+            "lng": -74.264,
+            "vacantes": 2
+          },
+          {
+            "ciudad": "Piedecuesta",
+            "lat": 6.987,
+            "lng": -73.05,
+            "vacantes": 2
+          },
+          {
+            "ciudad": "Puerto Boyacá",
+            "lat": 5.976,
+            "lng": -74.589,
+            "vacantes": 2
+          },
+          {
+            "ciudad": "Tenjo",
+            "lat": 4.872,
+            "lng": -74.144,
+            "vacantes": 2
+          },
+          {
+            "ciudad": "Zipaquirá",
+            "lat": 5.022,
+            "lng": -74.004,
+            "vacantes": 2
+          },
+          {
+            "ciudad": "Aguachica",
+            "lat": 8.309,
+            "lng": -73.616,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "Apartadó",
+            "lat": 7.883,
+            "lng": -76.625,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "Caldas",
+            "lat": 6.091,
+            "lng": -75.636,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "Galapa",
+            "lat": 10.898,
+            "lng": -74.886,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "La Calera",
+            "lat": 4.721,
+            "lng": -73.968,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "La Ceja",
+            "lat": 6.031,
+            "lng": -75.431,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "La Estrella",
+            "lat": 6.157,
+            "lng": -75.643,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "Siberia",
+            "lat": 4.763,
+            "lng": -74.152,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "Soledad",
+            "lat": 10.917,
+            "lng": -74.765,
+            "vacantes": 1
+          },
+          {
+            "ciudad": "Tunja",
+            "lat": 5.535,
+            "lng": -73.367,
+            "vacantes": 1
+          }
+        ],
+        "cobertura": "1.446 de 1.497 vacantes (97%) en 62 municipios georreferenciados. Ubicación aproximada del casco urbano."
+      },
+      "insights": {
+        "ranking": [
+          "Seguridad y Salud en el Trabajo encabeza la lista: 121 vacantes; el 95% pide especialización y el 98% la exige como requisito. Salario mediano de $4,25M.",
+          "Finanzas suma 89 vacantes y especialidades médicas 88. Las especialidades médicas registran el salario mediano más alto ($9,0M, 34 vacantes con salario).",
+          "Gerencia de proyectos (83), mercadeo y marketing digital (65) y educación (59) están entre las 8 áreas con más vacantes y tienen un programa de posgrado de la universidad."
+        ],
+        "perfil": [
+          "La mediana de experiencia solicitada es de 3 años; el 30% pide 5 años o más.",
+          "El 39% ofrece contrato a término indefinido y el 29% a término fijo.",
+          "Salud (396) y administración y gerencia (389) reúnen el 52% de las vacantes con posgrado."
+        ]
+      },
+      "nota": "Es una señal de demanda en vacantes, no un Índice de Oportunidad; falta cruzar graduados SNIES y Google Trends por posgrado. Especialidades médicas (88) y odontológicas (7) no se incluyen en la lectura de portafolio porque requieren programas de medicina u odontología.",
+      "fuentes": [
+        "Portales: elempleo (718), Computrabajo (603) y Magneto (176). La cobertura de Magneto es parcial y la Agencia Pública de Empleo (SENA) no tenía consulta en línea al momento de la extracción.",
+        "Inclusión: vacantes cuyo título, descripción o requisitos mencionan especialización, maestría, MBA, doctorado o posgrado, o cuyo nivel educativo mínimo es posgrado. Se eliminaron publicaciones repetidas entre portales.",
+        "Áreas: el texto libre del área de posgrado se agrupó en 28 familias; una vacante que pide varias áreas cuenta en cada una. Oferta Unisalle según lasalle.edu.co (especializaciones y maestrías).",
+        "Corte: extracción del 18 de noviembre de 2026."
+      ]
+    };
+
     const humanidadesEmpleabilidadData = {
       kpis: {
         totalVacantes: 1601,
@@ -3951,7 +6514,7 @@
         return;
       }
 
-      if (currentFaculty === "consolidado" || currentFaculty === "bases_extraidas") {
+      if (currentFaculty === "consolidado" || currentFaculty === "bases_extraidas" || currentFaculty === "negocios") {
         sub.innerHTML = "";
         sub.classList.add("hidden");
         return;
@@ -3990,6 +6553,8 @@
         ? "Vista consolidada de datos estratégicos del tablero."
         : currentFaculty === "bases_extraidas"
         ? "Registro de bases y fuentes extraídas para el análisis."
+        : currentFaculty === "negocios"
+        ? "Posgrados que más se repiten en las vacantes de empleo · corte 18 de noviembre de 2026."
         : "";
       renderFacultyContent();
     }
@@ -4011,6 +6576,14 @@
         empleabilidad.classList.add("hidden");
         indice.innerHTML = consolidadoDatosMarkup();
         empleabilidad.innerHTML = "";
+        return;
+      }
+
+      if (currentFaculty === "negocios") {
+        indice.classList.remove("hidden");
+        empleabilidad.classList.add("hidden");
+        empleabilidad.innerHTML = "";
+        renderPosgrados(indice);
         return;
       }
 
@@ -6954,7 +9527,8 @@
       arq1: { prefix: "arq", sigla: "Arquitectura, Diseño y Urbanismo", get emp() { return legacyEmp("arq1"); }, get idx() { return arqIndiceData; } },
       educacion: { prefix: "educacion", sigla: "Educación", get emp() { return legacyEmp("educacion"); }, get idx() { return educacionIndiceData; } },
       ingenieria: { prefix: "ingenieria", sigla: "Ingeniería", get emp() { return ingenieriaEmpleabilidadData; }, get idx() { return ingenieriaIndiceData; } },
-      agro: { prefix: "agro", sigla: "Agropecuarias", get emp() { return agroEmpleabilidadData; }, get idx() { return agroIndiceData; } }
+      agro: { prefix: "agro", sigla: "Agropecuarias", get emp() { return agroEmpleabilidadData; }, get idx() { return agroIndiceData; } },
+      feeds: { prefix: "feeds", sigla: "FEEDS", get emp() { return feedsEmpleabilidadData; }, get idx() { return feedsIndiceData; } }
     };
     const facultyMaps = {};
     const CLASS_COLORS = { "pill-high": "#2e7d32", "pill-growth": "#0277bd", "pill-saturation": "#e65100", "pill-niche": "#b71c1c" };
@@ -7613,6 +10187,293 @@
             emp.vacantesPorPrograma.map((p) => p.color));
         }
       }
+    }
+
+
+    // ---- Pestaña Posgrados: posgrados que más se repiten en las vacantes ----
+    const POSG_ESTADO = {
+      "Sí": { label: "Unisalle ofrece un programa en el área", color: "#2e7d32", soft: "#e8f5e9" },
+      "Relacionada": { label: "Programa relacionado", color: "#0277bd", soft: "#e3f2fd" },
+      "No": { label: "Sin programa en el área", color: "#9aa3b5", soft: "#f1f3f7" },
+      "Medicina": { label: "Requiere facultad de medicina u odontología", color: "#cbd5e1", soft: "#f8fafc" }
+    };
+    let posgFiltro = "todas";
+    INSIGHT_TONES.posgrados = { label: "Posgrados", color: "#4f46e5", icon: "▲" };
+    INSIGHT_TONES.perfil = { label: "Perfil de la vacante", color: "#6d28d9", icon: "⇄" };
+
+    function posgMoney(v) {
+      return v === null || v === undefined ? "—" : formatMillones(v);
+    }
+
+    function posgTablaRows() {
+      const d = posgradosData;
+      return d.familias
+        .filter((f) => posgFiltro === "todas" || (posgFiltro === "con" ? ["Sí", "Relacionada"].includes(f.estado) : f.estado === "No"))
+        .map((f) => {
+          const e = POSG_ESTADO[f.estado];
+          const oferta = f.estado === "No" ? "Sin programa en el área"
+            : f.estado === "Medicina" ? "Requiere facultad de medicina u odontología" : f.oferta;
+          return `
+            <tr>
+              <td><span class="inline-block h-2.5 w-2.5 rounded-full mr-2 align-middle" style="background:${e.color};"></span><strong>${f.familia}</strong></td>
+              <td class="text-center"><strong>${f.vacantes}</strong></td>
+              <td class="text-center">${f.esp}%</td>
+              <td class="text-center">${f.mae}%</td>
+              <td class="text-center">${f.requerido}%</td>
+              <td class="text-center">${posgMoney(f.salario)}</td>
+              <td><span class="inline-block rounded-lg px-2 py-1 text-xs font-bold" style="background:${e.soft}; color:${f.estado === "No" || f.estado === "Medicina" ? "#5f6675" : e.color};">${oferta}</span></td>
+            </tr>`;
+        }).join("");
+    }
+
+    function setPosgFiltro(v) {
+      posgFiltro = v;
+      document.querySelectorAll("[data-posg-filtro]").forEach((b) => b.classList.toggle("active", b.dataset.posgFiltro === v));
+      document.getElementById("posgTablaBody").innerHTML = posgTablaRows();
+    }
+
+    function posgradosMarkup() {
+      const d = posgradosData;
+      const kpis = d.kpis.map((k) => statTile("", k.valor.toLocaleString("es-CO") + k.sufijo, k.label, { count: k.valor, suffix: k.sufijo })).join("");
+      const leyenda = ["Sí", "Relacionada", "No", "Medicina"].map((k) => `
+        <span class="inline-flex items-center gap-1.5 text-xs text-slate-600 mr-4"><span class="h-3 w-3 rounded-sm" style="background:${POSG_ESTADO[k].color};"></span>${POSG_ESTADO[k].label}</span>`).join("");
+      const con = d.familias.filter((f) => ["Sí", "Relacionada"].includes(f.estado)).slice(0, 9);
+      const sin = d.familias.filter((f) => f.estado === "No").slice(0, 9);
+      const lista = (items, color, detalle) => items.map((f) => `
+        <li class="flex items-center gap-3 py-1.5 border-b border-white/60 last:border-0">
+          <span class="w-12 text-right text-lg font-extrabold" style="color:${color};">${f.vacantes}</span>
+          <span class="text-sm"><strong class="text-slate-800">${f.familia}</strong><span class="text-slate-500"> · ${detalle(f)}</span></span>
+        </li>`).join("");
+      const ciudades = d.mapa.ciudades.slice(0, 8);
+      const maxC = ciudades[0].vacantes;
+      return `
+        <div class="space-y-6">
+          <div class="panel p-4 md:p-6">
+            <div class="flex flex-wrap items-end justify-between gap-2 mb-4">
+              <div>
+                <h3 class="text-lg font-extrabold">Cuánto pesa el posgrado en las vacantes publicadas</h3>
+                <p class="text-sm text-slate-500">Base de vacantes que mencionan un posgrado en Computrabajo, elempleo y Magneto · corte 18 de noviembre de 2026</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">${kpis}</div>
+          </div>
+
+          <div class="panel p-4 md:p-6">
+            <h3 class="text-lg font-extrabold">Posgrados que más se repiten en las vacantes</h3>
+            <p class="text-sm text-slate-500 mb-3">Vacantes que piden cada área de posgrado (15 principales). Color según la oferta de posgrados de Unisalle en el área.</p>
+            <div class="mb-3">${leyenda}</div>
+            <div class="grid grid-cols-1 xl:grid-cols-3 gap-5">
+              <div class="xl:col-span-2 h-[520px]"><canvas id="posgRankingChart"></canvas></div>
+              <div class="space-y-3">${insightCardsMarkup(d.insights.ranking, "posgrados", 1)}</div>
+            </div>
+          </div>
+
+          <div class="panel p-4 md:p-6">
+            <div class="flex flex-wrap items-end justify-between gap-3 mb-3">
+              <div>
+                <h3 class="text-lg font-extrabold">Detalle por área de posgrado</h3>
+                <p class="text-sm text-slate-500">Especialización, maestría y requerido: % de las vacantes del área. Salario mediano: punto medio del rango publicado, solo vacantes con salario.</p>
+              </div>
+              <div class="flex gap-2">
+                <button class="sub-tab rounded-lg px-3 py-1.5 text-xs active" data-posg-filtro="todas" onclick="setPosgFiltro('todas')">Todas (${d.familias.length})</button>
+                <button class="sub-tab rounded-lg px-3 py-1.5 text-xs" data-posg-filtro="con" onclick="setPosgFiltro('con')">Con programa Unisalle</button>
+                <button class="sub-tab rounded-lg px-3 py-1.5 text-xs" data-posg-filtro="sin" onclick="setPosgFiltro('sin')">Sin programa</button>
+              </div>
+            </div>
+            <div class="table-wrap max-h-[520px] overflow-y-auto">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="background:#0b2742; color:#fff;">Área de posgrado</th>
+                    <th class="text-center" style="background:#0b2742; color:#fff;">Vacantes</th>
+                    <th class="text-center" style="background:#0b2742; color:#fff;">Especialización</th>
+                    <th class="text-center" style="background:#0b2742; color:#fff;">Maestría</th>
+                    <th class="text-center" style="background:#0b2742; color:#fff;">Requerido</th>
+                    <th class="text-center" style="background:#0b2742; color:#fff;">Salario mediano</th>
+                    <th style="background:#0b2742; color:#fff;">Oferta de posgrado Unisalle en el área</th>
+                  </tr>
+                </thead>
+                <tbody id="posgTablaBody">${posgTablaRows()}</tbody>
+              </table>
+            </div>
+            <p class="text-xs text-slate-500 mt-2 italic">Una vacante que pide varias áreas cuenta en cada una. Oferta Unisalle según lasalle.edu.co (especializaciones y maestrías).</p>
+          </div>
+
+          <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+            <div class="panel p-4 md:p-6">
+              <h3 class="text-lg font-extrabold">Nivel de posgrado mencionado</h3>
+              <p class="text-sm text-slate-500 mb-3">% de vacantes; una vacante puede mencionar más de un nivel</p>
+              <div class="h-[300px]"><canvas id="posgNivelesChart"></canvas></div>
+            </div>
+            <div class="panel p-4 md:p-6">
+              <h3 class="text-lg font-extrabold">Dónde se publican</h3>
+              <p class="text-xs text-slate-500 mb-3">${d.mapa.cobertura}</p>
+              <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <div id="posgMap" class="md:col-span-3 h-[300px] rounded-xl border border-slate-200 overflow-hidden"></div>
+                <ol class="md:col-span-2 space-y-2">
+                  ${ciudades.map((c, i) => `
+                    <li>
+                      <div class="flex justify-between text-sm"><span><strong>${i + 1}.</strong> ${c.ciudad}</span><strong>${c.vacantes.toLocaleString("es-CO")}</strong></div>
+                      <div class="h-1.5 rounded-full bg-slate-100 mt-1"><div class="h-1.5 rounded-full" style="width:${Math.round(100 * c.vacantes / maxC)}%; background:var(--faculty-secondary);"></div></div>
+                    </li>`).join("")}
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+            <div class="panel p-4 md:p-6">
+              <h3 class="text-lg font-extrabold">Vacantes por campo de conocimiento</h3>
+              <p class="text-sm text-slate-500 mb-3">Clasificación de la base según el área y el cargo</p>
+              <div class="h-[340px]"><canvas id="posgCamposChart"></canvas></div>
+            </div>
+            <div class="panel p-4 md:p-6">
+              <h3 class="text-lg font-extrabold">Competencias más mencionadas</h3>
+              <p class="text-sm text-slate-500 mb-3">Vacantes que mencionan cada competencia en el texto</p>
+              <div class="h-[340px]"><canvas id="posgCompetenciasChart"></canvas></div>
+            </div>
+          </div>
+
+          <div class="panel p-4 md:p-6">
+            <h3 class="text-lg font-extrabold mb-3">Perfil de las vacantes con posgrado</h3>
+            <div class="grid grid-cols-1 xl:grid-cols-3 gap-5 mb-4">
+              <div><p class="text-sm font-bold text-slate-600 mb-2">Experiencia solicitada</p><div class="h-[240px]"><canvas id="posgExperienciaChart"></canvas></div></div>
+              <div><p class="text-sm font-bold text-slate-600 mb-2">Tipo de contrato</p><div class="h-[240px]"><canvas id="posgContratoChart"></canvas></div></div>
+              <div><p class="text-sm font-bold text-slate-600 mb-2">Modalidad <span class="font-normal text-xs text-slate-500">(${d.modalidad.filter((m) => m.tipo !== "No especificada").reduce((a, m) => a + m.valor, 0)} vacantes que la indican)</span></p><div class="h-[240px]"><canvas id="posgModalidadChart"></canvas></div></div>
+            </div>
+            ${insightCardsMarkup(d.insights.perfil, "perfil")}
+          </div>
+
+          <div class="panel p-4 md:p-6">
+            <h3 class="text-lg font-extrabold mb-3">Lectura para el portafolio de posgrados</h3>
+            <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
+              <div class="rounded-xl overflow-hidden border border-slate-200">
+                <div class="px-4 py-2 text-white font-extrabold tracking-wide" style="background:#2e7d32;">ÁREAS CON PROGRAMA EN UNISALLE</div>
+                <div class="p-4" style="background:#e8f5e9;">
+                  <p class="text-xs italic text-slate-500 mb-1">Vacantes del área · programa relacionado</p>
+                  <ul>${lista(con, "#2e7d32", (f) => f.oferta.split(" · ")[0])}</ul>
+                </div>
+              </div>
+              <div class="rounded-xl overflow-hidden border border-slate-200">
+                <div class="px-4 py-2 text-white font-extrabold tracking-wide" style="background:#e65100;">ÁREAS SIN PROGRAMA EN UNISALLE</div>
+                <div class="p-4" style="background:#fff3e0;">
+                  <p class="text-xs italic text-slate-500 mb-1">Vacantes del área · % que pide especialización</p>
+                  <ul>${lista(sin, "#e65100", (f) => `${f.esp}% especialización`)}</ul>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-700"><strong class="text-slate-800">Para leer esta comparación: </strong>${d.nota}</div>
+          </div>
+
+          <div class="panel p-4 md:p-6">
+            <h3 class="text-lg font-extrabold mb-3">Fuentes y criterio</h3>
+            <ul class="space-y-2 text-sm text-slate-700 list-disc pl-5">${d.fuentes.map((t) => {
+              const i = t.indexOf(":");
+              return `<li><strong>${t.slice(0, i + 1)}</strong>${t.slice(i + 1)}</li>`;
+            }).join("")}</ul>
+          </div>
+        </div>`;
+    }
+
+    function posgHBar(id, labels, values, colors, opts = {}) {
+      safeDestroyChart(id);
+      const ctx = document.getElementById(id);
+      if (!ctx) return;
+      charts[id] = new Chart(ctx, {
+        type: "bar",
+        data: { labels, datasets: [{ data: values, backgroundColor: colors, borderRadius: 6, barThickness: opts.thickness || "flex", maxBarThickness: 26 }] },
+        options: {
+          indexAxis: opts.vertical ? "x" : "y",
+          responsive: true, maintainAspectRatio: false,
+          layout: { padding: { right: opts.vertical ? 0 : 36, top: opts.vertical ? 18 : 0 } },
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: (c) => opts.tooltip ? opts.tooltip(c.dataIndex) : `${c.raw.toLocaleString("es-CO")}${opts.suffix || ""}` } }
+          },
+          scales: {
+            x: opts.vertical ? { grid: { display: false } } : { display: false, beginAtZero: true },
+            y: opts.vertical ? { display: false, beginAtZero: true } : { grid: { display: false }, ticks: { font: { size: 12 }, color: "#1f2937" } }
+          },
+          animation: { duration: 900 }
+        },
+        plugins: [{
+          id: `${id}Labels`,
+          afterDatasetsDraw(chart) {
+            const { ctx: c } = chart;
+            const meta = chart.getDatasetMeta(0);
+            c.save();
+            c.font = "bold 12px Inter, sans-serif";
+            c.fillStyle = "#1f2937";
+            meta.data.forEach((bar, i) => {
+              const v = chart.data.datasets[0].data[i];
+              const t = `${Number(v).toLocaleString("es-CO")}${opts.suffix || ""}`;
+              if (opts.vertical) { c.textAlign = "center"; c.fillText(t, bar.x, bar.y - 6); }
+              else { c.textAlign = "left"; c.textBaseline = "middle"; c.fillText(t, bar.x + 6, bar.y); }
+            });
+            c.restore();
+          }
+        }]
+      });
+    }
+
+    function posgDoughnut(id, items) {
+      safeDestroyChart(id);
+      const ctx = document.getElementById(id);
+      if (!ctx) return;
+      const top = items.slice(0, 4);
+      const rest = items.slice(4).reduce((a, i) => a + i.valor, 0);
+      if (rest) top.push({ tipo: "Otros", valor: rest });
+      charts[id] = new Chart(ctx, {
+        type: "doughnut",
+        data: { labels: top.map((i) => i.tipo), datasets: [{ data: top.map((i) => i.valor), backgroundColor: ["#0b2742", "#f59e0b", "#0ea5a5", "#6d28d9", "#94a3b8"], borderWidth: 2, borderColor: "#fff" }] },
+        options: { responsive: true, maintainAspectRatio: false, cutout: "60%", plugins: { legend: { position: "bottom", labels: { boxWidth: 12, font: { size: 11 } } } } }
+      });
+    }
+
+    function buildPosgMap() {
+      const el = document.getElementById("posgMap");
+      if (!el) return;
+      if (facultyMaps.posg) { facultyMaps.posg.remove(); delete facultyMaps.posg; }
+      if (typeof L === "undefined") {
+        el.innerHTML = `<div class="h-full flex items-center justify-center text-sm text-slate-500 p-6 text-center">No fue posible cargar el mapa (se requiere conexión a internet). El ranking de municipios muestra la misma información.</div>`;
+        return;
+      }
+      const theme = getFacultyTheme(currentFaculty);
+      const map = L.map(el, { scrollWheelZoom: false }).setView([4.6, -74.3], 5);
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ", maxZoom: 12
+      }).addTo(map);
+      const rows = posgradosData.mapa.ciudades;
+      const max = Math.max(1, ...rows.map((r) => r.vacantes));
+      const layer = L.featureGroup();
+      rows.forEach((c) => {
+        L.circleMarker([c.lat, c.lng], { radius: 5 + 26 * Math.sqrt(c.vacantes / max), color: "#fff", weight: 1.5, fillColor: theme.primary, fillOpacity: 0.65 })
+          .bindTooltip(`<strong>${c.ciudad}</strong><br>${c.vacantes.toLocaleString("es-CO")} vacantes`, { sticky: true }).addTo(layer);
+      });
+      layer.addTo(map);
+      map.fitBounds(layer.getBounds().pad(0.2), { maxZoom: 6 });
+      facultyMaps.posg = map;
+      setTimeout(() => map.invalidateSize(), 250);
+    }
+
+    function renderPosgrados(indice) {
+      ensureFlipCardStyles();
+      indice.innerHTML = posgradosMarkup();
+      animateCounters(indice);
+      const d = posgradosData;
+      const top = d.familias.slice(0, 15);
+      posgHBar("posgRankingChart", top.map((f) => f.familia), top.map((f) => f.vacantes), top.map((f) => POSG_ESTADO[f.estado].color), {
+        tooltip: (i) => `${top[i].vacantes} vacantes · ${top[i].esp}% especialización · ${top[i].requerido}% requerido`
+      });
+      posgHBar("posgNivelesChart", d.niveles.map((n) => `${n.nivel} (${n.vacantes.toLocaleString("es-CO")})`), d.niveles.map((n) => n.pct),
+        ["#1e2761", "#0277bd", "#e65100", "#9aa3b5"], { suffix: "%" });
+      posgHBar("posgCamposChart", d.campos.map((c) => c.item), d.campos.map((c) => c.vacantes), d.campos.map(() => "#0277bd"));
+      posgHBar("posgCompetenciasChart", d.competencias.map((c) => c.item), d.competencias.map((c) => c.vacantes), d.competencias.map(() => "#1e2761"));
+      posgHBar("posgExperienciaChart", d.experiencia.map((e) => e.rango), d.experiencia.map((e) => e.vacantes),
+        d.experiencia.map((e) => e.rango === "Sin dato" ? "#cbd5e1" : getFacultyTheme(currentFaculty).secondary), { vertical: true });
+      posgDoughnut("posgContratoChart", d.contrato);
+      posgDoughnut("posgModalidadChart", d.modalidad.filter((m) => m.tipo !== "No especificada"));
+      buildPosgMap();
     }
 
     init();
